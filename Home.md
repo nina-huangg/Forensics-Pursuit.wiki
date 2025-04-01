@@ -25,11 +25,11 @@ The collection of games can be accessed and played via itch.io. Below we've link
 ## The Team 🫧
 The team is composed of game developers and forensics science students from the University of Toronto. We are lucky to have a team of passionate students and professors who bring together their expertise in forensic science, game design, and technology to create an engaging and educational experience! 
 
-#### Professors
+**Professors** <br/>
 [Steve Engels](https://www.cs.toronto.edu/~sengels/index.shtml) - Department of Computer Science <br/>
 [Vivienne Luk](https://www.linkedin.com/in/vivienne-luk/) - Department of Forensic Science
 
-#### Students
+**Students** <br/>
 Nina Huang - Department of Computer Science <br/>
 Janet Fu - Department of Computer Science <br/>
 Janna Lim - Department of Computer Science <br/>
