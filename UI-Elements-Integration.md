@@ -1,6 +1,6 @@
-# UI Integration 🎨
+# UI Elements Integration 🎨
 
-This page shows how to incorporate different UI sprites into your game. 
+This section shows how to incorporate different UI sprites into your game. 
 
 <img src="https://github.com/user-attachments/assets/f97ce4b2-f3c3-408f-8c66-e1412148d707" width="300">
 <img src="https://github.com/user-attachments/assets/ebd634f5-9642-4c2b-a888-d9c9e2a3eb86" width="230">
@@ -15,7 +15,7 @@ Character sprites play a crucial role in enhancing a game's visual storytelling 
 <img src="https://github.com/user-attachments/assets/e802a694-ac64-434e-a343-37cf54102b93" width=150><br/><br/>
 
 
-- Access the sprites [here](https://github.com/nina-huangg/Forensics-Pursuit/tree/main/UI%20Assets/Characters) or through `Forensics Pursuit > UI Assets > Characters`<br/>
+- Access the sprites [here](https://github.com/nina-huangg/Forensics-Pursuit/tree/main/UI%20Assets/UI%20Elements/Characters) or through `Forensics Pursuit > UI Assets > UI Elements > Characters`<br/>
 - Follow this [guide](https://general-growth-d39.notion.site/Adding-Character-Sprites-1a377b5f498280ee9c4ccdef80ee6104) on how to incorporate these sprites into your game!
 
 ### Interface Sprites 🖼️
@@ -24,6 +24,5 @@ Interface sprites help to convey an overall theme to a game. Design elements suc
 <img src="https://github.com/user-attachments/assets/dcc6126f-9d36-4bbf-8c08-4cca5ae37e98" width=400>
 <img src="https://github.com/user-attachments/assets/eb080a1a-51fd-4fcd-a4dc-25cdd47117dd" width=300><br/><br/>
 
-- Access the sprites [here](https://github.com/nina-huangg/Forensics-Pursuit/tree/main/UI%20Assets/UI%20Elements) or through `Forensics Pursuit > UI Assets > UI Elements`<br/>
+- Access the sprites [here](https://github.com/nina-huangg/Forensics-Pursuit/tree/main/UI%20Assets/UI%20Elements/Interface) or through `Forensics Pursuit > UI Assets > UI Elements > Interface`<br/>
 - Follow this [guide](https://material-turkey-35e.notion.site/Forensics-Pursuit-UI-Element-Integration-1a52ed3b681e8094ad87c1ce220eb4a5) on how to incorporate these sprites into your game!
-
