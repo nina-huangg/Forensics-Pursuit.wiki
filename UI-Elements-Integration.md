@@ -26,3 +26,10 @@ Interface sprites help to convey an overall theme to a game. Design elements suc
 
 - Access the sprites [here](https://github.com/nina-huangg/Forensics-Pursuit/tree/main/UI%20Assets/UI%20Elements/Interface) or through `Forensics Pursuit > UI Assets > UI Elements > Interface`<br/>
 - Follow this [guide](https://material-turkey-35e.notion.site/Forensics-Pursuit-UI-Element-Integration-1a52ed3b681e8094ad87c1ce220eb4a5) on how to incorporate these sprites into your game!
+
+### Border Highlight ✏️
+Tools in our game typically have a border around them to indicate their state. When **idle** (the player is not interacting with the tool), there is a gray border signaling that it is not being used. When a player hovers over a tool, the object's border is highlighted to show that it is **interactable** and selected (shown below). To maintain consistency in the width and colors of the borders we use, our team has created a guide that uses at third-party website for border creation. 
+<img src="https://github.com/user-attachments/assets/73d7f70f-1d91-48eb-ae28-a239da96d7f8" width=300>
+
+- Follow this [guide](https://general-growth-d39.notion.site/Adding-Borders-to-Images-1b377b5f4982807695c9c977248df41d) on how to create and incorporate borders into your game!
+
