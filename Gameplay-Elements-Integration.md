@@ -9,8 +9,9 @@ As you can see in the image below, players can toggle between two tabs on the to
 - The `evidence` tab contains the different pieces of evidence that players have collected. Players can navigate to this tab to review their collection or perform analysis on it in the lab scene. 
 <img src="https://github.com/user-attachments/assets/2e2e18ff-b0e0-4665-be6b-c59a83d42ca1" width=300>
 
-- Follow this [guide](https://docs.google.com/document/d/1rMiDmbP7p3kRriJYnvZqPol3Vs8KnZPVWPt-nyMTvGg/edit?tab=t.0) on how to incorporate integrate the toolbox design into your game!
+- Follow this [guide](https://www.notion.so/Forensics-Pursuit-Inventory-V2-Guide-1cf2ed3b681e80c5ab35fc02b0e57767) on how to incorporate integrate the toolbox design into your game!
 - The inventory code referred to by the guide can be accessed [here](https://github.com/nina-huangg/Forensics-Pursuit/tree/main/UI%20Assets/Gameplay%20Elements/Toolbox%20Setup) or through `Forensics Pursuit > UI Assets > Gameplay Elements > Toolbox Setup`<br/>
+- [Deprecated Guide](https://docs.google.com/document/d/1rMiDmbP7p3kRriJYnvZqPol3Vs8KnZPVWPt-nyMTvGg/edit?tab=t.0) - linked for logging purposes.
 
 ### Oven Timer ⏲️
 An oven is often used in a forensics lab for purposes such as evidence drying, fingerprint development, and sterilization. We've created reproducible oven logic that you can add to your scene. <br/><br/>
