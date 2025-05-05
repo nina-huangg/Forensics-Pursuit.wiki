@@ -21,6 +21,7 @@ The collection of games can be accessed and played via itch.io. Below we've link
 - [Prototype - Evidence Collection Scene](https://forensics-pursuit.itch.io/forensics-pursuit) <br/>
 - [Prototype - Lab Scene](https://forensics-pursuit.itch.io/forensics-pursuit-lab-scene)<br/>
 - [Tutorial - Evidence Collection Scene](https://forensics-pursuit.itch.io/forensics-pursuit-level-prototype)<br/>
+- [Testimony Scene Walkthrough](https://drive.google.com/file/d/1QIvNk86lnX0ZjWOUga41OyEtvRoQqK1k/view)
 
 ## The Team 🫧
 The team is composed of game developers and forensics science students from the University of Toronto. We are lucky to have a team of passionate students and professors who bring together their expertise in forensic science, game design, and technology to create an engaging and educational experience! 
