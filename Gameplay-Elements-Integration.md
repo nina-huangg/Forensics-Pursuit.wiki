@@ -5,13 +5,15 @@ This section shows how you can incorporate different gameplay elements into your
 The toolbox design is an integral aspect of our game. It stores the tools and objects that determine how the player can interact with the level. <br/> <br/>
 As you can see in the image below, players can toggle between two tabs on the toolbar. <br/>
 - The `toolbox` tab contains all the tools (ex. flashlight, fingerprint powder, evidence tape,... etc) that the players can use during both the evidence collection scene and lab analysis scene. 
-  - Some tools come in multiple variations. For instance, forensic flashlights are available in different wavelengths, such as UV (365nm), blue (450nm), and green (525nm). The pop-up shown in the image below appears when players click on an expandable tool, allowing them to select from the different variations. 
+  - **Deprecated (TBD):** Some tools come in multiple variations. For instance, forensic flashlights are available in different wavelengths, such as UV (365nm), blue (450nm), and green (525nm). The pop-up shown in the image below appears when players click on an expandable tool, allowing them to select from the different variations. 
 - The `evidence` tab contains the different pieces of evidence that players have collected. Players can navigate to this tab to review their collection or perform analysis on it in the lab scene. 
 <img src="https://github.com/user-attachments/assets/2e2e18ff-b0e0-4665-be6b-c59a83d42ca1" width=300>
 
-- Follow this [guide](https://www.notion.so/Forensics-Pursuit-Inventory-V2-Guide-1cf2ed3b681e80c5ab35fc02b0e57767) on how to incorporate integrate the toolbox design into your game!
-- The inventory code referred to by the guide can be accessed [here](https://github.com/nina-huangg/Forensics-Pursuit/tree/main/UI%20Assets/Gameplay%20Elements/Toolbox%20Setup) or through `Forensics Pursuit > UI Assets > Gameplay Elements > Toolbox Setup`<br/>
+- The [Level Template](https://github.com/nina-huangg/Forensics-Pursuit/tree/main/Level%20Template) already has this integrated, and we would encourage you to use that; but if you'd like to try integrating it yourself, further information can be found in inventory.rpy.
+- The inventory code can be accessed [here](https://github.com/nina-huangg/Forensics-Pursuit/tree/main/UI%20Assets/Gameplay%20Elements/Toolbox%20Setup) or through `Forensics Pursuit > UI Assets > Gameplay Elements > Toolbox Setup`<br/>
+- [Deprecated Guide 2026-05-12](https://www.notion.so/Forensics-Pursuit-Inventory-V2-Guide-1cf2ed3b681e80c5ab35fc02b0e57767) - linked for logging purposes.
 - [Deprecated Guide](https://docs.google.com/document/d/1rMiDmbP7p3kRriJYnvZqPol3Vs8KnZPVWPt-nyMTvGg/edit?tab=t.0) - linked for logging purposes.
+
 
 ### Oven Timer ⏲️
 An oven is often used in a forensics lab for purposes such as evidence drying, fingerprint development, and sterilization. We've created reproducible oven logic that you can add to your scene. <br/><br/>
